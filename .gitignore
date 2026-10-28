@@ -14,3 +14,5 @@ wp-config.php
 *.log
 .DS_Store
 Thumbs.db
+# Local analysis scratch
+/_*
