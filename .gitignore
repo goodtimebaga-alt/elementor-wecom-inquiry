@@ -1,0 +1,16 @@
+# Local releases and generated tests
+/*.zip
+/tests/run-generated.php
+# Credentials and local configuration
+.env
+.env.*
+*.pem
+*.key
+*_id_ed25519
+wp-config.php
+# Customer data and backups
+*.sql
+*.sql.gz
+*.log
+.DS_Store
+Thumbs.db
